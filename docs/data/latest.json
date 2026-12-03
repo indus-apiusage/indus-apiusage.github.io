@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:22:15.641Z",
+  "generatedAt": "2026-12-03T12:39:20.172Z",
   "source": {
     "baseUrl": "https://www.foropencode.com",
     "scope": "self",
@@ -83,14 +83,14 @@
       "username": "JunhaoCai27",
       "displayName": "JunhaoCai27",
       "group": "default",
-      "requestCount": 88311,
-      "remainingRawQuota": 28512144,
-      "remainingPrimaryBalance": 57.024288,
-      "usedRawQuota": 271469417,
-      "usedPrimaryCost": 542.938834,
+      "requestCount": 88375,
+      "remainingRawQuota": 27928811,
+      "remainingPrimaryBalance": 55.857622,
+      "usedRawQuota": 272052750,
+      "usedPrimaryCost": 544.1055,
       "totalRawQuota": 299981561,
       "totalPrimaryQuota": 599.963122,
-      "utilizationRate": 0.904954,
+      "utilizationRate": 0.906898,
       "gptPlus": {
         "key": "gpt_plus",
         "ratio": 0.06,
@@ -100,9 +100,9 @@
   ],
   "summary": {
     "totalDays": 30,
-    "totalRequests": 37907,
-    "totalRawQuota": 97166953,
-    "totalPrimaryCost": 194.333906,
+    "totalRequests": 37971,
+    "totalRawQuota": 97763242,
+    "totalPrimaryCost": 195.526484,
     "totalSecondaryCost": 0,
     "activePeople": 4,
     "activeTokens": 6,
@@ -4525,13 +4525,13 @@
     },
     {
       "date": "2026-12-03",
-      "requests": 1174,
-      "rawQuota": 2806582,
-      "primaryCost": 5.613164,
+      "requests": 1238,
+      "rawQuota": 3402871,
+      "primaryCost": 6.805742,
       "secondaryCost": 0,
-      "promptTokens": 114625251,
-      "completionTokens": 671292,
-      "cacheReadTokens": 104767872,
+      "promptTokens": 121557088,
+      "completionTokens": 715350,
+      "cacheReadTokens": 111541760,
       "cacheWriteTokens": 0,
       "people": [
         {
@@ -4540,32 +4540,41 @@
           "tokenNames": [
             "水下具身"
           ],
-          "requests": 839,
-          "rawQuota": 2240105,
-          "primaryCost": 4.48021,
+          "requests": 906,
+          "rawQuota": 2839499,
+          "primaryCost": 5.678998,
           "secondaryCost": 0,
-          "promptTokens": 75776023,
-          "completionTokens": 458700,
-          "cacheReadTokens": 68938880,
+          "promptTokens": 82885231,
+          "completionTokens": 503679,
+          "cacheReadTokens": 75849856,
           "cacheWriteTokens": 0,
           "models": [
             {
               "name": "gpt-6.2-astra",
-              "requests": 180,
-              "rawQuota": 909657,
-              "primaryCost": 1.819314,
+              "requests": 217,
+              "rawQuota": 1000521,
+              "primaryCost": 2.001042,
               "secondaryCost": 0,
-              "promptTokens": 19750935,
-              "completionTokens": 114629
+              "promptTokens": 23635969,
+              "completionTokens": 128730
             },
             {
               "name": "gpt-5.6-luna",
-              "requests": 277,
-              "rawQuota": 739891,
-              "primaryCost": 1.479782,
+              "requests": 278,
+              "rawQuota": 741287,
+              "primaryCost": 1.482574,
               "secondaryCost": 0,
-              "promptTokens": 23876463,
-              "completionTokens": 77777
+              "promptTokens": 23921244,
+              "completionTokens": 78071
+            },
+            {
+              "name": "gpt-5.6-sol",
+              "requests": 56,
+              "rawQuota": 738342,
+              "primaryCost": 1.476684,
+              "secondaryCost": 0,
+              "promptTokens": 4563448,
+              "completionTokens": 54476
             },
             {
               "name": "gpt-6.2-sol",
@@ -4575,15 +4584,6 @@
               "secondaryCost": 0,
               "promptTokens": 30747928,
               "completionTokens": 242269
-            },
-            {
-              "name": "gpt-5.6-sol",
-              "requests": 27,
-              "rawQuota": 231208,
-              "primaryCost": 0.462416,
-              "secondaryCost": 0,
-              "promptTokens": 1384055,
-              "completionTokens": 23892
             },
             {
               "name": "gpt-6-luna",
@@ -4602,23 +4602,23 @@
           "tokenNames": [
             "cjh"
           ],
-          "requests": 316,
-          "rawQuota": 531423,
-          "primaryCost": 1.062846,
+          "requests": 313,
+          "rawQuota": 528318,
+          "primaryCost": 1.056636,
           "secondaryCost": 0,
-          "promptTokens": 37500938,
-          "completionTokens": 209619,
-          "cacheReadTokens": 34547840,
+          "promptTokens": 37323567,
+          "completionTokens": 208698,
+          "cacheReadTokens": 34410752,
           "cacheWriteTokens": 0,
           "models": [
             {
               "name": "gpt-6.2-sol",
-              "requests": 283,
-              "rawQuota": 314002,
-              "primaryCost": 0.628004,
+              "requests": 280,
+              "rawQuota": 310897,
+              "primaryCost": 0.621794,
               "secondaryCost": 0,
-              "promptTokens": 34336285,
-              "completionTokens": 182900
+              "promptTokens": 34158914,
+              "completionTokens": 181979
             },
             {
               "name": "gpt-6-astra",
@@ -4679,39 +4679,39 @@
       "models": [
         {
           "name": "gpt-6.2-astra",
-          "requests": 199,
-          "rawQuota": 944711,
-          "primaryCost": 1.889422,
+          "requests": 236,
+          "rawQuota": 1035575,
+          "primaryCost": 2.07115,
           "secondaryCost": 0,
-          "promptTokens": 21099225,
-          "completionTokens": 117602
+          "promptTokens": 24984259,
+          "completionTokens": 131703
         },
         {
           "name": "gpt-5.6-luna",
-          "requests": 277,
-          "rawQuota": 739891,
-          "primaryCost": 1.479782,
+          "requests": 278,
+          "rawQuota": 741287,
+          "primaryCost": 1.482574,
           "secondaryCost": 0,
-          "promptTokens": 23876463,
-          "completionTokens": 77777
-        },
-        {
-          "name": "gpt-6.2-sol",
-          "requests": 635,
-          "rawQuota": 672828,
-          "primaryCost": 1.345656,
-          "secondaryCost": 0,
-          "promptTokens": 65084213,
-          "completionTokens": 425169
+          "promptTokens": 23921244,
+          "completionTokens": 78071
         },
         {
           "name": "gpt-5.6-sol",
-          "requests": 27,
-          "rawQuota": 231208,
-          "primaryCost": 0.462416,
+          "requests": 56,
+          "rawQuota": 738342,
+          "primaryCost": 1.476684,
           "secondaryCost": 0,
-          "promptTokens": 1384055,
-          "completionTokens": 23892
+          "promptTokens": 4563448,
+          "completionTokens": 54476
+        },
+        {
+          "name": "gpt-6.2-sol",
+          "requests": 632,
+          "rawQuota": 669723,
+          "primaryCost": 1.339446,
+          "secondaryCost": 0,
+          "promptTokens": 64906842,
+          "completionTokens": 424248
         },
         {
           "name": "gpt-6-astra",
@@ -4733,35 +4733,35 @@
         "cjh"
       ],
       "totals": {
-        "requests": 17710,
-        "rawQuota": 45100506,
-        "primaryCost": 90.201012,
+        "requests": 17707,
+        "rawQuota": 45097401,
+        "primaryCost": 90.194802,
         "secondaryCost": 0,
-        "promptTokens": 2326475696,
-        "completionTokens": 12662728,
-        "cacheReadTokens": 2055050360,
+        "promptTokens": 2326298325,
+        "completionTokens": 12661807,
+        "cacheReadTokens": 2054913272,
         "cacheWriteTokens": 358275
       },
       "days": [
         {
           "date": "2026-12-03",
-          "requests": 316,
-          "rawQuota": 531423,
-          "primaryCost": 1.062846,
+          "requests": 313,
+          "rawQuota": 528318,
+          "primaryCost": 1.056636,
           "secondaryCost": 0,
-          "promptTokens": 37500938,
-          "completionTokens": 209619,
-          "cacheReadTokens": 34547840,
+          "promptTokens": 37323567,
+          "completionTokens": 208698,
+          "cacheReadTokens": 34410752,
           "cacheWriteTokens": 0,
           "models": [
             {
               "name": "gpt-6.2-sol",
-              "requests": 283,
-              "rawQuota": 314002,
-              "primaryCost": 0.628004,
+              "requests": 280,
+              "rawQuota": 310897,
+              "primaryCost": 0.621794,
               "secondaryCost": 0,
-              "promptTokens": 34336285,
-              "completionTokens": 182900
+              "promptTokens": 34158914,
+              "completionTokens": 181979
             },
             {
               "name": "gpt-6-astra",
@@ -6540,44 +6540,53 @@
         "横向"
       ],
       "totals": {
-        "requests": 5110,
-        "rawQuota": 13996051,
-        "primaryCost": 27.992102,
+        "requests": 5177,
+        "rawQuota": 14595445,
+        "primaryCost": 29.19089,
         "secondaryCost": 0,
-        "promptTokens": 684516155,
-        "completionTokens": 2399632,
-        "cacheReadTokens": 615378858,
+        "promptTokens": 691625363,
+        "completionTokens": 2444611,
+        "cacheReadTokens": 622289834,
         "cacheWriteTokens": 0
       },
       "days": [
         {
           "date": "2026-12-03",
-          "requests": 839,
-          "rawQuota": 2240105,
-          "primaryCost": 4.48021,
+          "requests": 906,
+          "rawQuota": 2839499,
+          "primaryCost": 5.678998,
           "secondaryCost": 0,
-          "promptTokens": 75776023,
-          "completionTokens": 458700,
-          "cacheReadTokens": 68938880,
+          "promptTokens": 82885231,
+          "completionTokens": 503679,
+          "cacheReadTokens": 75849856,
           "cacheWriteTokens": 0,
           "models": [
             {
               "name": "gpt-6.2-astra",
-              "requests": 180,
-              "rawQuota": 909657,
-              "primaryCost": 1.819314,
+              "requests": 217,
+              "rawQuota": 1000521,
+              "primaryCost": 2.001042,
               "secondaryCost": 0,
-              "promptTokens": 19750935,
-              "completionTokens": 114629
+              "promptTokens": 23635969,
+              "completionTokens": 128730
             },
             {
               "name": "gpt-5.6-luna",
-              "requests": 277,
-              "rawQuota": 739891,
-              "primaryCost": 1.479782,
+              "requests": 278,
+              "rawQuota": 741287,
+              "primaryCost": 1.482574,
               "secondaryCost": 0,
-              "promptTokens": 23876463,
-              "completionTokens": 77777
+              "promptTokens": 23921244,
+              "completionTokens": 78071
+            },
+            {
+              "name": "gpt-5.6-sol",
+              "requests": 56,
+              "rawQuota": 738342,
+              "primaryCost": 1.476684,
+              "secondaryCost": 0,
+              "promptTokens": 4563448,
+              "completionTokens": 54476
             },
             {
               "name": "gpt-6.2-sol",
@@ -6587,15 +6596,6 @@
               "secondaryCost": 0,
               "promptTokens": 30747928,
               "completionTokens": 242269
-            },
-            {
-              "name": "gpt-5.6-sol",
-              "requests": 27,
-              "rawQuota": 231208,
-              "primaryCost": 0.462416,
-              "secondaryCost": 0,
-              "promptTokens": 1384055,
-              "completionTokens": 23892
             },
             {
               "name": "gpt-6-luna",
@@ -11083,32 +11083,41 @@
       "tokenNames": [
         "水下具身"
       ],
-      "requests": 839,
-      "rawQuota": 2240105,
-      "primaryCost": 4.48021,
+      "requests": 906,
+      "rawQuota": 2839499,
+      "primaryCost": 5.678998,
       "secondaryCost": 0,
-      "promptTokens": 75776023,
-      "completionTokens": 458700,
-      "cacheReadTokens": 68938880,
+      "promptTokens": 82885231,
+      "completionTokens": 503679,
+      "cacheReadTokens": 75849856,
       "cacheWriteTokens": 0,
       "models": [
         {
           "name": "gpt-6.2-astra",
-          "requests": 180,
-          "rawQuota": 909657,
-          "primaryCost": 1.819314,
+          "requests": 217,
+          "rawQuota": 1000521,
+          "primaryCost": 2.001042,
           "secondaryCost": 0,
-          "promptTokens": 19750935,
-          "completionTokens": 114629
+          "promptTokens": 23635969,
+          "completionTokens": 128730
         },
         {
           "name": "gpt-5.6-luna",
-          "requests": 277,
-          "rawQuota": 739891,
-          "primaryCost": 1.479782,
+          "requests": 278,
+          "rawQuota": 741287,
+          "primaryCost": 1.482574,
           "secondaryCost": 0,
-          "promptTokens": 23876463,
-          "completionTokens": 77777
+          "promptTokens": 23921244,
+          "completionTokens": 78071
+        },
+        {
+          "name": "gpt-5.6-sol",
+          "requests": 56,
+          "rawQuota": 738342,
+          "primaryCost": 1.476684,
+          "secondaryCost": 0,
+          "promptTokens": 4563448,
+          "completionTokens": 54476
         },
         {
           "name": "gpt-6.2-sol",
@@ -11118,15 +11127,6 @@
           "secondaryCost": 0,
           "promptTokens": 30747928,
           "completionTokens": 242269
-        },
-        {
-          "name": "gpt-5.6-sol",
-          "requests": 27,
-          "rawQuota": 231208,
-          "primaryCost": 0.462416,
-          "secondaryCost": 0,
-          "promptTokens": 1384055,
-          "completionTokens": 23892
         },
         {
           "name": "gpt-6-luna",
@@ -11146,23 +11146,23 @@
       "tokenNames": [
         "cjh"
       ],
-      "requests": 316,
-      "rawQuota": 531423,
-      "primaryCost": 1.062846,
+      "requests": 313,
+      "rawQuota": 528318,
+      "primaryCost": 1.056636,
       "secondaryCost": 0,
-      "promptTokens": 37500938,
-      "completionTokens": 209619,
-      "cacheReadTokens": 34547840,
+      "promptTokens": 37323567,
+      "completionTokens": 208698,
+      "cacheReadTokens": 34410752,
       "cacheWriteTokens": 0,
       "models": [
         {
           "name": "gpt-6.2-sol",
-          "requests": 283,
-          "rawQuota": 314002,
-          "primaryCost": 0.628004,
+          "requests": 280,
+          "rawQuota": 310897,
+          "primaryCost": 0.621794,
           "secondaryCost": 0,
-          "promptTokens": 34336285,
-          "completionTokens": 182900
+          "promptTokens": 34158914,
+          "completionTokens": 181979
         },
         {
           "name": "gpt-6-astra",
