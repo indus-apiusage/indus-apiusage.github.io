@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:49:07.134Z",
+  "generatedAt": "2026-12-11T05:06:26.708Z",
   "source": {
     "baseUrl": "https://www.foropencode.com",
     "scope": "self",
@@ -83,14 +83,14 @@
       "username": "JunhaoCai27",
       "displayName": "JunhaoCai27",
       "group": "default",
-      "requestCount": 98274,
-      "remainingRawQuota": 46285734,
-      "remainingPrimaryBalance": 92.571468,
-      "usedRawQuota": 303695827,
-      "usedPrimaryCost": 607.391654,
+      "requestCount": 98301,
+      "remainingRawQuota": 46241329,
+      "remainingPrimaryBalance": 92.482658,
+      "usedRawQuota": 303740232,
+      "usedPrimaryCost": 607.480464,
       "totalRawQuota": 349981561,
       "totalPrimaryQuota": 699.963122,
-      "utilizationRate": 0.867748,
+      "utilizationRate": 0.867875,
       "gptPlus": {
         "key": "gpt_plus",
         "ratio": 0.15,
@@ -100,9 +100,9 @@
   ],
   "summary": {
     "totalDays": 30,
-    "totalRequests": 39097,
-    "totalRawQuota": 102886734,
-    "totalPrimaryCost": 205.773468,
+    "totalRequests": 39125,
+    "totalRawQuota": 102932409,
+    "totalPrimaryCost": 205.864818,
     "totalSecondaryCost": 0,
     "activePeople": 4,
     "activeTokens": 6,
@@ -4890,15 +4890,41 @@
     },
     {
       "date": "2026-12-11",
-      "requests": 701,
-      "rawQuota": 1456224,
-      "primaryCost": 2.912448,
+      "requests": 729,
+      "rawQuota": 1501899,
+      "primaryCost": 3.003798,
       "secondaryCost": 0,
-      "promptTokens": 52400935,
-      "completionTokens": 289544,
-      "cacheReadTokens": 46468170,
+      "promptTokens": 53713994,
+      "completionTokens": 299464,
+      "cacheReadTokens": 47582026,
       "cacheWriteTokens": 0,
       "people": [
+        {
+          "personId": "zdy",
+          "displayName": "曾德宇",
+          "tokenNames": [
+            "zdy"
+          ],
+          "requests": 484,
+          "rawQuota": 755241,
+          "primaryCost": 1.510482,
+          "secondaryCost": 0,
+          "promptTokens": 26973240,
+          "completionTokens": 156549,
+          "cacheReadTokens": 23916826,
+          "cacheWriteTokens": 0,
+          "models": [
+            {
+              "name": "gpt-6.2-sol",
+              "requests": 484,
+              "rawQuota": 755241,
+              "primaryCost": 1.510482,
+              "secondaryCost": 0,
+              "promptTokens": 26973240,
+              "completionTokens": 156549
+            }
+          ]
+        },
         {
           "personId": "cjh",
           "displayName": "蔡俊豪",
@@ -4933,43 +4959,17 @@
               "completionTokens": 41
             }
           ]
-        },
-        {
-          "personId": "zdy",
-          "displayName": "曾德宇",
-          "tokenNames": [
-            "zdy"
-          ],
-          "requests": 456,
-          "rawQuota": 709566,
-          "primaryCost": 1.419132,
-          "secondaryCost": 0,
-          "promptTokens": 25660181,
-          "completionTokens": 146629,
-          "cacheReadTokens": 22802970,
-          "cacheWriteTokens": 0,
-          "models": [
-            {
-              "name": "gpt-6.2-sol",
-              "requests": 456,
-              "rawQuota": 709566,
-              "primaryCost": 1.419132,
-              "secondaryCost": 0,
-              "promptTokens": 25660181,
-              "completionTokens": 146629
-            }
-          ]
         }
       ],
       "models": [
         {
           "name": "gpt-6.2-sol",
-          "requests": 700,
-          "rawQuota": 1455015,
-          "primaryCost": 2.91003,
+          "requests": 728,
+          "rawQuota": 1500690,
+          "primaryCost": 3.00138,
           "secondaryCost": 0,
-          "promptTokens": 52385061,
-          "completionTokens": 289503
+          "promptTokens": 53698120,
+          "completionTokens": 299423
         },
         {
           "name": "gpt-6-luna",
@@ -5985,35 +5985,35 @@
         "zdy"
       ],
       "totals": {
-        "requests": 12617,
-        "rawQuota": 33509168,
-        "primaryCost": 67.018336,
+        "requests": 12645,
+        "rawQuota": 33554843,
+        "primaryCost": 67.109686,
         "secondaryCost": 0,
-        "promptTokens": 1316537196,
-        "completionTokens": 7150221,
-        "cacheReadTokens": 1110252143,
+        "promptTokens": 1317850255,
+        "completionTokens": 7160141,
+        "cacheReadTokens": 1111365999,
         "cacheWriteTokens": 0
       },
       "days": [
         {
           "date": "2026-12-11",
-          "requests": 456,
-          "rawQuota": 709566,
-          "primaryCost": 1.419132,
+          "requests": 484,
+          "rawQuota": 755241,
+          "primaryCost": 1.510482,
           "secondaryCost": 0,
-          "promptTokens": 25660181,
-          "completionTokens": 146629,
-          "cacheReadTokens": 22802970,
+          "promptTokens": 26973240,
+          "completionTokens": 156549,
+          "cacheReadTokens": 23916826,
           "cacheWriteTokens": 0,
           "models": [
             {
               "name": "gpt-6.2-sol",
-              "requests": 456,
-              "rawQuota": 709566,
-              "primaryCost": 1.419132,
+              "requests": 484,
+              "rawQuota": 755241,
+              "primaryCost": 1.510482,
               "secondaryCost": 0,
-              "promptTokens": 25660181,
-              "completionTokens": 146629
+              "promptTokens": 26973240,
+              "completionTokens": 156549
             }
           ]
         },
@@ -11776,6 +11776,33 @@
     },
     {
       "date": "2026-12-11",
+      "personId": "zdy",
+      "displayName": "曾德宇",
+      "tokenNames": [
+        "zdy"
+      ],
+      "requests": 484,
+      "rawQuota": 755241,
+      "primaryCost": 1.510482,
+      "secondaryCost": 0,
+      "promptTokens": 26973240,
+      "completionTokens": 156549,
+      "cacheReadTokens": 23916826,
+      "cacheWriteTokens": 0,
+      "models": [
+        {
+          "name": "gpt-6.2-sol",
+          "requests": 484,
+          "rawQuota": 755241,
+          "primaryCost": 1.510482,
+          "secondaryCost": 0,
+          "promptTokens": 26973240,
+          "completionTokens": 156549
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
       "personId": "cjh",
       "displayName": "蔡俊豪",
       "tokenNames": [
@@ -11807,33 +11834,6 @@
           "secondaryCost": 0,
           "promptTokens": 15874,
           "completionTokens": 41
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "personId": "zdy",
-      "displayName": "曾德宇",
-      "tokenNames": [
-        "zdy"
-      ],
-      "requests": 456,
-      "rawQuota": 709566,
-      "primaryCost": 1.419132,
-      "secondaryCost": 0,
-      "promptTokens": 25660181,
-      "completionTokens": 146629,
-      "cacheReadTokens": 22802970,
-      "cacheWriteTokens": 0,
-      "models": [
-        {
-          "name": "gpt-6.2-sol",
-          "requests": 456,
-          "rawQuota": 709566,
-          "primaryCost": 1.419132,
-          "secondaryCost": 0,
-          "promptTokens": 25660181,
-          "completionTokens": 146629
         }
       ]
     }
