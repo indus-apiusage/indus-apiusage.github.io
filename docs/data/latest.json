@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:30:46.012Z",
+  "generatedAt": "2026-12-16T02:47:37.860Z",
   "source": {
     "baseUrl": "https://www.foropencode.com",
     "scope": "self",
@@ -83,14 +83,14 @@
       "username": "JunhaoCai27",
       "displayName": "JunhaoCai27",
       "group": "default",
-      "requestCount": 103991,
-      "remainingRawQuota": 29619107,
-      "remainingPrimaryBalance": 59.238214,
-      "usedRawQuota": 320362454,
-      "usedPrimaryCost": 640.724908,
+      "requestCount": 104008,
+      "remainingRawQuota": 29446158,
+      "remainingPrimaryBalance": 58.892316,
+      "usedRawQuota": 320535403,
+      "usedPrimaryCost": 641.070806,
       "totalRawQuota": 349981561,
       "totalPrimaryQuota": 699.963122,
-      "utilizationRate": 0.91537,
+      "utilizationRate": 0.915864,
       "gptPlus": {
         "key": "gpt_plus",
         "ratio": 0.08,
@@ -100,9 +100,9 @@
   ],
   "summary": {
     "totalDays": 30,
-    "totalRequests": 36903,
-    "totalRawQuota": 97735006,
-    "totalPrimaryCost": 195.470012,
+    "totalRequests": 36921,
+    "totalRawQuota": 97912081,
+    "totalPrimaryCost": 195.824162,
     "totalSecondaryCost": 0,
     "activePeople": 4,
     "activeTokens": 6,
@@ -4875,13 +4875,13 @@
     },
     {
       "date": "2026-12-16",
-      "requests": 136,
-      "rawQuota": 695455,
-      "primaryCost": 1.39091,
+      "requests": 154,
+      "rawQuota": 872530,
+      "primaryCost": 1.74506,
       "secondaryCost": 0,
-      "promptTokens": 6850784,
-      "completionTokens": 85866,
-      "cacheReadTokens": 5889701,
+      "promptTokens": 8778067,
+      "completionTokens": 92266,
+      "cacheReadTokens": 7282908,
       "cacheWriteTokens": 0,
       "people": [
         {
@@ -4890,23 +4890,23 @@
           "tokenNames": [
             "zdy"
           ],
-          "requests": 112,
-          "rawQuota": 546958,
-          "primaryCost": 1.093916,
+          "requests": 113,
+          "rawQuota": 563518,
+          "primaryCost": 1.127036,
           "secondaryCost": 0,
-          "promptTokens": 4650022,
-          "completionTokens": 75188,
-          "cacheReadTokens": 3907689,
+          "promptTokens": 4694389,
+          "completionTokens": 75227,
+          "cacheReadTokens": 3911017,
           "cacheWriteTokens": 0,
           "models": [
             {
               "name": "gpt-6.3-astra",
-              "requests": 112,
-              "rawQuota": 546958,
-              "primaryCost": 1.093916,
+              "requests": 113,
+              "rawQuota": 563518,
+              "primaryCost": 1.127036,
               "secondaryCost": 0,
-              "promptTokens": 4650022,
-              "completionTokens": 75188
+              "promptTokens": 4694389,
+              "completionTokens": 75227
             }
           ]
         },
@@ -4916,23 +4916,58 @@
           "tokenNames": [
             "cjh"
           ],
-          "requests": 24,
-          "rawQuota": 148497,
-          "primaryCost": 0.296994,
+          "requests": 39,
+          "rawQuota": 293842,
+          "primaryCost": 0.587684,
           "secondaryCost": 0,
-          "promptTokens": 2200762,
-          "completionTokens": 10678,
-          "cacheReadTokens": 1982012,
+          "promptTokens": 3799048,
+          "completionTokens": 16320,
+          "cacheReadTokens": 3228181,
           "cacheWriteTokens": 0,
           "models": [
             {
               "name": "gpt-6.3-astra",
-              "requests": 24,
-              "rawQuota": 148497,
-              "primaryCost": 0.296994,
+              "requests": 34,
+              "rawQuota": 283273,
+              "primaryCost": 0.566546,
               "secondaryCost": 0,
-              "promptTokens": 2200762,
-              "completionTokens": 10678
+              "promptTokens": 3403645,
+              "completionTokens": 14220
+            },
+            {
+              "name": "gpt-6.2-sol",
+              "requests": 5,
+              "rawQuota": 10569,
+              "primaryCost": 0.021138,
+              "secondaryCost": 0,
+              "promptTokens": 395403,
+              "completionTokens": 2100
+            }
+          ]
+        },
+        {
+          "personId": "unknown",
+          "displayName": "水下具身",
+          "tokenNames": [
+            "水下具身"
+          ],
+          "requests": 2,
+          "rawQuota": 15170,
+          "primaryCost": 0.03034,
+          "secondaryCost": 0,
+          "promptTokens": 284630,
+          "completionTokens": 719,
+          "cacheReadTokens": 143710,
+          "cacheWriteTokens": 0,
+          "models": [
+            {
+              "name": "gpt-6.2-sol",
+              "requests": 2,
+              "rawQuota": 15170,
+              "primaryCost": 0.03034,
+              "secondaryCost": 0,
+              "promptTokens": 284630,
+              "completionTokens": 719
             }
           ]
         }
@@ -4940,12 +4975,21 @@
       "models": [
         {
           "name": "gpt-6.3-astra",
-          "requests": 136,
-          "rawQuota": 695455,
-          "primaryCost": 1.39091,
+          "requests": 147,
+          "rawQuota": 846791,
+          "primaryCost": 1.693582,
           "secondaryCost": 0,
-          "promptTokens": 6850784,
-          "completionTokens": 85866
+          "promptTokens": 8098034,
+          "completionTokens": 89447
+        },
+        {
+          "name": "gpt-6.2-sol",
+          "requests": 7,
+          "rawQuota": 25739,
+          "primaryCost": 0.051478,
+          "secondaryCost": 0,
+          "promptTokens": 680033,
+          "completionTokens": 2819
         }
       ]
     }
@@ -4958,35 +5002,44 @@
         "cjh"
       ],
       "totals": {
-        "requests": 17875,
-        "rawQuota": 46828664,
-        "primaryCost": 93.657328,
+        "requests": 17890,
+        "rawQuota": 46974009,
+        "primaryCost": 93.948018,
         "secondaryCost": 0,
-        "promptTokens": 2214759001,
-        "completionTokens": 10901256,
-        "cacheReadTokens": 1957018440,
+        "promptTokens": 2216357287,
+        "completionTokens": 10906898,
+        "cacheReadTokens": 1958264609,
         "cacheWriteTokens": 0
       },
       "days": [
         {
           "date": "2026-12-16",
-          "requests": 24,
-          "rawQuota": 148497,
-          "primaryCost": 0.296994,
+          "requests": 39,
+          "rawQuota": 293842,
+          "primaryCost": 0.587684,
           "secondaryCost": 0,
-          "promptTokens": 2200762,
-          "completionTokens": 10678,
-          "cacheReadTokens": 1982012,
+          "promptTokens": 3799048,
+          "completionTokens": 16320,
+          "cacheReadTokens": 3228181,
           "cacheWriteTokens": 0,
           "models": [
             {
               "name": "gpt-6.3-astra",
-              "requests": 24,
-              "rawQuota": 148497,
-              "primaryCost": 0.296994,
+              "requests": 34,
+              "rawQuota": 283273,
+              "primaryCost": 0.566546,
               "secondaryCost": 0,
-              "promptTokens": 2200762,
-              "completionTokens": 10678
+              "promptTokens": 3403645,
+              "completionTokens": 14220
+            },
+            {
+              "name": "gpt-6.2-sol",
+              "requests": 5,
+              "rawQuota": 10569,
+              "primaryCost": 0.021138,
+              "secondaryCost": 0,
+              "promptTokens": 395403,
+              "completionTokens": 2100
             }
           ]
         },
@@ -5979,35 +6032,35 @@
         "zdy"
       ],
       "totals": {
-        "requests": 11235,
-        "rawQuota": 30207526,
-        "primaryCost": 60.415052,
+        "requests": 11236,
+        "rawQuota": 30224086,
+        "primaryCost": 60.448172,
         "secondaryCost": 0,
-        "promptTokens": 1166782195,
-        "completionTokens": 5077354,
-        "cacheReadTokens": 1002132541,
+        "promptTokens": 1166826562,
+        "completionTokens": 5077393,
+        "cacheReadTokens": 1002135869,
         "cacheWriteTokens": 0
       },
       "days": [
         {
           "date": "2026-12-16",
-          "requests": 112,
-          "rawQuota": 546958,
-          "primaryCost": 1.093916,
+          "requests": 113,
+          "rawQuota": 563518,
+          "primaryCost": 1.127036,
           "secondaryCost": 0,
-          "promptTokens": 4650022,
-          "completionTokens": 75188,
-          "cacheReadTokens": 3907689,
+          "promptTokens": 4694389,
+          "completionTokens": 75227,
+          "cacheReadTokens": 3911017,
           "cacheWriteTokens": 0,
           "models": [
             {
               "name": "gpt-6.3-astra",
-              "requests": 112,
-              "rawQuota": 546958,
-              "primaryCost": 1.093916,
+              "requests": 113,
+              "rawQuota": 563518,
+              "primaryCost": 1.127036,
               "secondaryCost": 0,
-              "promptTokens": 4650022,
-              "completionTokens": 75188
+              "promptTokens": 4694389,
+              "completionTokens": 75227
             }
           ]
         },
@@ -6779,16 +6832,38 @@
         "水下具身"
       ],
       "totals": {
-        "requests": 6746,
-        "rawQuota": 19370777,
-        "primaryCost": 38.741554,
+        "requests": 6748,
+        "rawQuota": 19385947,
+        "primaryCost": 38.771894,
         "secondaryCost": 0,
-        "promptTokens": 861413858,
-        "completionTokens": 3052540,
-        "cacheReadTokens": 778068265,
+        "promptTokens": 861698488,
+        "completionTokens": 3053259,
+        "cacheReadTokens": 778211975,
         "cacheWriteTokens": 0
       },
       "days": [
+        {
+          "date": "2026-12-16",
+          "requests": 2,
+          "rawQuota": 15170,
+          "primaryCost": 0.03034,
+          "secondaryCost": 0,
+          "promptTokens": 284630,
+          "completionTokens": 719,
+          "cacheReadTokens": 143710,
+          "cacheWriteTokens": 0,
+          "models": [
+            {
+              "name": "gpt-6.2-sol",
+              "requests": 2,
+              "rawQuota": 15170,
+              "primaryCost": 0.03034,
+              "secondaryCost": 0,
+              "promptTokens": 284630,
+              "completionTokens": 719
+            }
+          ]
+        },
         {
           "date": "2026-12-15",
           "requests": 291,
@@ -11610,23 +11685,23 @@
       "tokenNames": [
         "zdy"
       ],
-      "requests": 112,
-      "rawQuota": 546958,
-      "primaryCost": 1.093916,
+      "requests": 113,
+      "rawQuota": 563518,
+      "primaryCost": 1.127036,
       "secondaryCost": 0,
-      "promptTokens": 4650022,
-      "completionTokens": 75188,
-      "cacheReadTokens": 3907689,
+      "promptTokens": 4694389,
+      "completionTokens": 75227,
+      "cacheReadTokens": 3911017,
       "cacheWriteTokens": 0,
       "models": [
         {
           "name": "gpt-6.3-astra",
-          "requests": 112,
-          "rawQuota": 546958,
-          "primaryCost": 1.093916,
+          "requests": 113,
+          "rawQuota": 563518,
+          "primaryCost": 1.127036,
           "secondaryCost": 0,
-          "promptTokens": 4650022,
-          "completionTokens": 75188
+          "promptTokens": 4694389,
+          "completionTokens": 75227
         }
       ]
     },
@@ -11637,23 +11712,59 @@
       "tokenNames": [
         "cjh"
       ],
-      "requests": 24,
-      "rawQuota": 148497,
-      "primaryCost": 0.296994,
+      "requests": 39,
+      "rawQuota": 293842,
+      "primaryCost": 0.587684,
       "secondaryCost": 0,
-      "promptTokens": 2200762,
-      "completionTokens": 10678,
-      "cacheReadTokens": 1982012,
+      "promptTokens": 3799048,
+      "completionTokens": 16320,
+      "cacheReadTokens": 3228181,
       "cacheWriteTokens": 0,
       "models": [
         {
           "name": "gpt-6.3-astra",
-          "requests": 24,
-          "rawQuota": 148497,
-          "primaryCost": 0.296994,
+          "requests": 34,
+          "rawQuota": 283273,
+          "primaryCost": 0.566546,
           "secondaryCost": 0,
-          "promptTokens": 2200762,
-          "completionTokens": 10678
+          "promptTokens": 3403645,
+          "completionTokens": 14220
+        },
+        {
+          "name": "gpt-6.2-sol",
+          "requests": 5,
+          "rawQuota": 10569,
+          "primaryCost": 0.021138,
+          "secondaryCost": 0,
+          "promptTokens": 395403,
+          "completionTokens": 2100
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "personId": "unknown",
+      "displayName": "水下具身",
+      "tokenNames": [
+        "水下具身"
+      ],
+      "requests": 2,
+      "rawQuota": 15170,
+      "primaryCost": 0.03034,
+      "secondaryCost": 0,
+      "promptTokens": 284630,
+      "completionTokens": 719,
+      "cacheReadTokens": 143710,
+      "cacheWriteTokens": 0,
+      "models": [
+        {
+          "name": "gpt-6.2-sol",
+          "requests": 2,
+          "rawQuota": 15170,
+          "primaryCost": 0.03034,
+          "secondaryCost": 0,
+          "promptTokens": 284630,
+          "completionTokens": 719
         }
       ]
     }
