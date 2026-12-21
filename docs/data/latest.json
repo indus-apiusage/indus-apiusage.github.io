@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:49:40.791Z",
+  "generatedAt": "2026-12-21T01:50:26.371Z",
   "source": {
     "baseUrl": "https://www.foropencode.com",
     "scope": "self",
@@ -83,14 +83,14 @@
       "username": "JunhaoCai27",
       "displayName": "JunhaoCai27",
       "group": "default",
-      "requestCount": 108294,
-      "remainingRawQuota": 15166121,
-      "remainingPrimaryBalance": 30.332242,
-      "usedRawQuota": 334815440,
-      "usedPrimaryCost": 669.63088,
+      "requestCount": 108375,
+      "remainingRawQuota": 14985838,
+      "remainingPrimaryBalance": 29.971676,
+      "usedRawQuota": 334995723,
+      "usedPrimaryCost": 669.991446,
       "totalRawQuota": 349981561,
       "totalPrimaryQuota": 699.963122,
-      "utilizationRate": 0.956666,
+      "utilizationRate": 0.957181,
       "gptPlus": {
         "key": "gpt_plus",
         "ratio": 0.08,
@@ -100,9 +100,9 @@
   ],
   "summary": {
     "totalDays": 30,
-    "totalRequests": 35561,
-    "totalRawQuota": 94818703,
-    "totalPrimaryCost": 189.637406,
+    "totalRequests": 35642,
+    "totalRawQuota": 94998986,
+    "totalPrimaryCost": 189.997972,
     "totalSecondaryCost": 0,
     "activePeople": 4,
     "activeTokens": 6,
@@ -5053,16 +5053,88 @@
     },
     {
       "date": "2026-12-21",
-      "requests": 0,
-      "rawQuota": 0,
-      "primaryCost": 0,
+      "requests": 81,
+      "rawQuota": 180283,
+      "primaryCost": 0.360566,
       "secondaryCost": 0,
-      "promptTokens": 0,
-      "completionTokens": 0,
-      "cacheReadTokens": 0,
+      "promptTokens": 12316050,
+      "completionTokens": 63188,
+      "cacheReadTokens": 11404374,
       "cacheWriteTokens": 0,
-      "people": [],
-      "models": []
+      "people": [
+        {
+          "personId": "unknown",
+          "displayName": "水下具身",
+          "tokenNames": [
+            "水下具身"
+          ],
+          "requests": 62,
+          "rawQuota": 143445,
+          "primaryCost": 0.28689,
+          "secondaryCost": 0,
+          "promptTokens": 9724836,
+          "completionTokens": 48617,
+          "cacheReadTokens": 8987841,
+          "cacheWriteTokens": 0,
+          "models": [
+            {
+              "name": "gpt-6.2-sol",
+              "requests": 62,
+              "rawQuota": 143445,
+              "primaryCost": 0.28689,
+              "secondaryCost": 0,
+              "promptTokens": 9724836,
+              "completionTokens": 48617
+            }
+          ]
+        },
+        {
+          "personId": "cjh",
+          "displayName": "蔡俊豪",
+          "tokenNames": [
+            "cjh"
+          ],
+          "requests": 19,
+          "rawQuota": 36838,
+          "primaryCost": 0.073676,
+          "secondaryCost": 0,
+          "promptTokens": 2591214,
+          "completionTokens": 14571,
+          "cacheReadTokens": 2416533,
+          "cacheWriteTokens": 0,
+          "models": [
+            {
+              "name": "gpt-6.1-sol",
+              "requests": 19,
+              "rawQuota": 36838,
+              "primaryCost": 0.073676,
+              "secondaryCost": 0,
+              "promptTokens": 2591214,
+              "completionTokens": 14571
+            }
+          ]
+        }
+      ],
+      "models": [
+        {
+          "name": "gpt-6.2-sol",
+          "requests": 62,
+          "rawQuota": 143445,
+          "primaryCost": 0.28689,
+          "secondaryCost": 0,
+          "promptTokens": 9724836,
+          "completionTokens": 48617
+        },
+        {
+          "name": "gpt-6.1-sol",
+          "requests": 19,
+          "rawQuota": 36838,
+          "primaryCost": 0.073676,
+          "secondaryCost": 0,
+          "promptTokens": 2591214,
+          "completionTokens": 14571
+        }
+      ]
     }
   ],
   "people": [
@@ -5073,16 +5145,38 @@
         "cjh"
       ],
       "totals": {
-        "requests": 17804,
-        "rawQuota": 48707290,
-        "primaryCost": 97.41458,
+        "requests": 17823,
+        "rawQuota": 48744128,
+        "primaryCost": 97.488256,
         "secondaryCost": 0,
-        "promptTokens": 2164656045,
-        "completionTokens": 10416523,
-        "cacheReadTokens": 1920033251,
+        "promptTokens": 2167247259,
+        "completionTokens": 10431094,
+        "cacheReadTokens": 1922449784,
         "cacheWriteTokens": 0
       },
       "days": [
+        {
+          "date": "2026-12-21",
+          "requests": 19,
+          "rawQuota": 36838,
+          "primaryCost": 0.073676,
+          "secondaryCost": 0,
+          "promptTokens": 2591214,
+          "completionTokens": 14571,
+          "cacheReadTokens": 2416533,
+          "cacheWriteTokens": 0,
+          "models": [
+            {
+              "name": "gpt-6.1-sol",
+              "requests": 19,
+              "rawQuota": 36838,
+              "primaryCost": 0.073676,
+              "secondaryCost": 0,
+              "promptTokens": 2591214,
+              "completionTokens": 14571
+            }
+          ]
+        },
         {
           "date": "2026-12-20",
           "requests": 315,
@@ -6886,16 +6980,38 @@
         "水下具身"
       ],
       "totals": {
-        "requests": 7785,
-        "rawQuota": 21709966,
-        "primaryCost": 43.419932,
+        "requests": 7847,
+        "rawQuota": 21853411,
+        "primaryCost": 43.706822,
         "secondaryCost": 0,
-        "promptTokens": 941909376,
-        "completionTokens": 3542475,
-        "cacheReadTokens": 845050740,
+        "promptTokens": 951634212,
+        "completionTokens": 3591092,
+        "cacheReadTokens": 854038581,
         "cacheWriteTokens": 0
       },
       "days": [
+        {
+          "date": "2026-12-21",
+          "requests": 62,
+          "rawQuota": 143445,
+          "primaryCost": 0.28689,
+          "secondaryCost": 0,
+          "promptTokens": 9724836,
+          "completionTokens": 48617,
+          "cacheReadTokens": 8987841,
+          "cacheWriteTokens": 0,
+          "models": [
+            {
+              "name": "gpt-6.2-sol",
+              "requests": 62,
+              "rawQuota": 143445,
+              "primaryCost": 0.28689,
+              "secondaryCost": 0,
+              "promptTokens": 9724836,
+              "completionTokens": 48617
+            }
+          ]
+        },
         {
           "date": "2026-12-20",
           "requests": 119,
@@ -11913,6 +12029,60 @@
           "secondaryCost": 0,
           "promptTokens": 12890,
           "completionTokens": 32
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "personId": "unknown",
+      "displayName": "水下具身",
+      "tokenNames": [
+        "水下具身"
+      ],
+      "requests": 62,
+      "rawQuota": 143445,
+      "primaryCost": 0.28689,
+      "secondaryCost": 0,
+      "promptTokens": 9724836,
+      "completionTokens": 48617,
+      "cacheReadTokens": 8987841,
+      "cacheWriteTokens": 0,
+      "models": [
+        {
+          "name": "gpt-6.2-sol",
+          "requests": 62,
+          "rawQuota": 143445,
+          "primaryCost": 0.28689,
+          "secondaryCost": 0,
+          "promptTokens": 9724836,
+          "completionTokens": 48617
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "personId": "cjh",
+      "displayName": "蔡俊豪",
+      "tokenNames": [
+        "cjh"
+      ],
+      "requests": 19,
+      "rawQuota": 36838,
+      "primaryCost": 0.073676,
+      "secondaryCost": 0,
+      "promptTokens": 2591214,
+      "completionTokens": 14571,
+      "cacheReadTokens": 2416533,
+      "cacheWriteTokens": 0,
+      "models": [
+        {
+          "name": "gpt-6.1-sol",
+          "requests": 19,
+          "rawQuota": 36838,
+          "primaryCost": 0.073676,
+          "secondaryCost": 0,
+          "promptTokens": 2591214,
+          "completionTokens": 14571
         }
       ]
     }
